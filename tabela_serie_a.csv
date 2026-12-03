@@ -1,21 +1,21 @@
 posicao,time_id,time,escudo,jogos,pontos,vitorias,empates,derrotas,saldo_gols,gols_pro,gols_contra,forma,atualizado_em
-1,1783,Flamengo,https://crests.football-data.org/1783.png,37,81,24,9,4,43,76,33,"D,D,W,W,W",2026-12-02
-2,1769,Palmeiras,https://crests.football-data.org/1769.png,37,74,21,11,5,35,64,29,"L,D,L,W,D",2026-12-02
-3,1771,Cruzeiro,https://crests.football-data.org/1771.png,37,69,21,6,10,10,60,50,"W,W,W,W,W",2026-12-02
-4,1765,Fluminense,https://crests.football-data.org/1765.png,37,63,18,9,10,14,57,43,"L,W,W,W,W",2026-12-02
-5,1768,Paranaense,https://crests.football-data.org/1768.png,37,57,16,9,12,6,56,50,"L,W,L,L,L",2026-12-02
-6,1777,Bahia,https://crests.football-data.org/1777.png,37,57,15,12,10,5,52,47,"W,L,D,L,W",2026-12-02
-7,6685,Santos,https://crests.football-data.org/6685.png,37,53,14,11,12,1,54,53,"W,L,W,L,D",2026-12-02
-8,1766,Mineiro,https://crests.football-data.org/1766.png,37,52,14,10,13,2,45,43,"L,D,D,L,L",2026-12-02
-9,4286,Bragantino,https://crests.football-data.org/4286.png,37,50,14,8,15,4,46,42,"L,W,L,W,W",2026-12-02
-10,1780,Vasco da Gama,https://crests.football-data.org/1780.png,37,50,14,8,15,-3,49,52,"W,L,W,W,W",2026-12-02
-11,1776,São Paulo,https://crests.football-data.org/1776.png,37,48,13,9,15,1,43,42,"W,D,L,D,L",2026-12-02
-12,4241,Coritiba,https://crests.football-data.org/4241.png,37,46,12,10,15,-11,43,54,"D,W,L,L,W",2026-12-02
-13,1782,Vitória,https://crests.football-data.org/1782.png,37,44,12,8,17,-13,44,57,"L,W,W,L,L",2026-12-02
-14,1779,Corinthians,https://crests.football-data.org/1779.png,37,44,11,11,15,0,44,44,"W,D,W,D,W",2026-12-02
-15,4364,Mirassol,https://crests.football-data.org/4364.png,37,44,11,11,15,-7,42,49,"W,L,D,W,L",2026-12-02
-16,1770,Botafogo,https://crests.football-data.org/1770.png,37,43,11,10,16,-12,48,60,"L,D,L,W,L",2026-12-02
-17,6684,Internacional,https://crests.football-data.org/6684.png,37,41,10,11,16,-7,42,49,"W,L,L,W,L",2026-12-02
-18,1767,Grêmio,https://crests.football-data.org/1767.png,37,41,10,11,16,-9,41,50,"L,W,D,L,W",2026-12-02
-19,4287,Clube do Remo,https://crests.football-data.org/4287.png,37,32,7,11,19,-22,42,64,"L,L,W,L,W",2026-12-02
-20,1772,Chapecoense,https://crests.football-data.org/1772_large.png,37,24,5,9,23,-37,37,74,"W,L,L,L,L",2026-12-02
+1,1783,Flamengo,https://crests.football-data.org/1783.png,38,82,24,10,4,43,76,33,"D,D,D,W,W",2026-12-03
+2,1769,Palmeiras,https://crests.football-data.org/1769.png,38,75,21,12,5,35,65,30,"D,L,D,L,W",2026-12-03
+3,1771,Cruzeiro,https://crests.football-data.org/1771.png,38,72,22,6,10,11,63,52,"W,W,W,W,W",2026-12-03
+4,1765,Fluminense,https://crests.football-data.org/1765.png,38,63,18,9,11,13,58,45,"L,L,W,W,W",2026-12-03
+5,1777,Bahia,https://crests.football-data.org/1777.png,38,60,16,12,10,6,54,48,"W,W,L,D,L",2026-12-03
+6,1768,Paranaense,https://crests.football-data.org/1768.png,38,58,16,10,12,6,57,51,"D,L,W,L,L",2026-12-03
+7,6685,Santos,https://crests.football-data.org/6685.png,38,56,15,11,12,5,58,53,"W,W,L,W,L",2026-12-03
+8,4286,Bragantino,https://crests.football-data.org/4286.png,38,53,15,8,15,5,48,43,"W,L,W,L,W",2026-12-03
+9,1780,Vasco da Gama,https://crests.football-data.org/1780.png,38,53,15,8,15,0,52,52,"W,W,L,W,W",2026-12-03
+10,1766,Mineiro,https://crests.football-data.org/1766.png,38,52,14,10,14,1,46,45,"L,L,D,D,L",2026-12-03
+11,1776,São Paulo,https://crests.football-data.org/1776.png,38,49,13,10,15,1,44,43,"D,W,D,L,D",2026-12-03
+12,1779,Corinthians,https://crests.football-data.org/1779.png,38,47,12,11,15,3,47,44,"W,W,D,W,D",2026-12-03
+13,4241,Coritiba,https://crests.football-data.org/4241.png,38,47,12,11,15,-11,44,55,"D,D,W,L,L",2026-12-03
+14,1782,Vitória,https://crests.football-data.org/1782.png,38,44,12,8,18,-16,44,60,"L,L,W,W,L",2026-12-03
+15,1767,Grêmio,https://crests.football-data.org/1767.png,38,44,11,11,16,-8,42,50,"W,L,W,D,L",2026-12-03
+16,4364,Mirassol,https://crests.football-data.org/4364.png,38,44,11,11,16,-8,42,50,"L,W,L,D,W",2026-12-03
+17,1770,Botafogo,https://crests.football-data.org/1770.png,38,43,11,10,17,-16,48,64,"L,L,D,L,W",2026-12-03
+18,6684,Internacional,https://crests.football-data.org/6684.png,38,41,10,11,17,-8,44,52,"L,W,L,L,W",2026-12-03
+19,4287,Clube do Remo,https://crests.football-data.org/4287.png,38,32,7,11,20,-25,42,67,"L,L,L,W,L",2026-12-03
+20,1772,Chapecoense,https://crests.football-data.org/1772_large.png,38,25,5,10,23,-37,37,74,"D,W,L,L,L",2026-12-03
